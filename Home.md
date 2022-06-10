@@ -164,7 +164,7 @@ The following list illustrates some common MyPy typing issues encountered in the
 ### [error-1]:
 Need type annotation for '`Variable_name`' (hint: "`Variable_name`: Dict[\<type>, \<type>] = ...")  [var-annotated]
 
-##### Violation:
+##### Cause:
 The MyPy is unable fetch a variable's type and that variable is not a constant but the variable is used in the codebase.
 
 Example taken from the [codebase](https://github.com/oppia/oppia/blob/8d4efdb2b1521eb6432ddc12e7bed55c8e90db06/core/domain/action_registry.py#L41):
@@ -180,7 +180,7 @@ _actions: Dict[str, base.BaseLearnerActionSpec] = {}
 
 ### [error-2]:
 Module has no attribute "`<attribute_name>`"  [attr-defined]
-##### Violation:
+##### Cause:
 MyPy is not able to find attribute which is defined in a module.
 ##### Solution:
 Sometimes in oppia codebase a module is imported indirectly into the file. Example taken from the [codebase](https://github.com/oppia/oppia/blob/8d4efdb2b1521eb6432ddc12e7bed55c8e90db06/core/domain/action_registry.py#L34)
@@ -206,7 +206,7 @@ Basically here we are importing `stats_models` module but that module is importe
 
 ### [error-3]:
 ...
-##### Violation:
+##### Cause:
 ...
 ##### Solution:
 ...
